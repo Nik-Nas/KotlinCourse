@@ -1,6 +1,7 @@
 package com.example.module2
 
 import android.os.Bundle
+import android.util.Log
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -35,12 +36,38 @@ import com.example.module2.ui.theme.Module2Theme
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        Log.d("MODULE_3", "onCreate")
         enableEdgeToEdge()
         setContent {
             Module2Theme {
                 Hello(Modifier, "Kotlin")
             }
         }
+    }
+
+    override fun onStart() {
+        super.onStart()
+        Log.d("MODULE_3", "onStart")
+    }
+
+    override fun onResume() {
+        super.onResume()
+        Log.d("MODULE_3", "onResume")
+    }
+
+    override fun onPause() {
+        super.onPause()
+        Log.d("MODULE_3", "onPause")
+    }
+
+    override fun onStop() {
+        super.onStop()
+        Log.d("MODULE_3", "onStop")
+    }
+
+    override fun onDestroy() {
+        super.onDestroy()
+        Log.d("MODULE_3", "onDestroy")
     }
 }
 
@@ -68,7 +95,7 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
             modifier = modifier,
         )
     }
-}
+}/*
 @Preview(
     name = "round",
     showBackground = true,
@@ -87,7 +114,7 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
     showBackground = true,
     showSystemUi = true,
     device = "spec:parent=pixel_8,orientation=portrait"
-)
+)*/
 @Composable
 fun HelloPreview() {
     Module2Theme {
@@ -95,7 +122,7 @@ fun HelloPreview() {
     }
 }
 
-@Preview(name = "Task 3_1", showBackground = true, showSystemUi = true, group = "Task 3")
+//@Preview(name = "Task 3_1", showBackground = true, showSystemUi = true, group = "Task 3")
 @Composable
 fun Task3_1(modifier: Modifier = Modifier,
             name: String? = stringResource(R.string.jetpack_compose_definition)) {
@@ -112,7 +139,7 @@ fun Task3_1(modifier: Modifier = Modifier,
     }
 }
 
-@Preview(name = "Task 3_2", showBackground = true, showSystemUi = true, group = "Task 3")
+//@Preview(name = "Task 3_2", showBackground = true, showSystemUi = true, group = "Task 3")
 @Composable
 fun Task3_2(modifier: Modifier = Modifier,
             name: String? = stringResource(R.string.jetpack_compose_definition)){
@@ -128,7 +155,7 @@ fun Task3_2(modifier: Modifier = Modifier,
     }
 }
 
-@Preview(name = "Task 3_3", showBackground = true, showSystemUi = true, group = "Task 3")
+//@Preview(name = "Task 3_3", showBackground = true, showSystemUi = true, group = "Task 3")
 @Composable
 fun Task3_3(modifier: Modifier = Modifier,
             name: String? = stringResource(R.string.jetpack_compose_definition)){
@@ -144,7 +171,7 @@ fun Task3_3(modifier: Modifier = Modifier,
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
-@Preview (name = "Task 4", showBackground = true, showSystemUi = true, group = "Task 4")
+//@Preview (name = "Task 4", showBackground = true, showSystemUi = true, group = "Task 4")
 @Composable fun Task4(){
     Module2Theme {
         Scaffold(
