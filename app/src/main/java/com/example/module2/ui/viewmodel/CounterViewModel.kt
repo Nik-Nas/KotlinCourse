@@ -1,4 +1,4 @@
-package com.example.module2.viewmodel
+package com.example.module2.ui.viewmodel
 
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf

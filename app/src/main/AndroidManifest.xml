@@ -38,7 +38,21 @@
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".screen.Module3Task4"
+            android:name=".ui.screen.Module3Task4"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.screen.M3T5Home"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.screen.M3T5Details"
+            android:exported="false"
+            android:label="@string/title_activity_m3_t5_details"
+            android:theme="@style/Theme.Module2"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.navigation.MainApp"
             android:exported="true"
             android:windowSoftInputMode="adjustResize" />
     </application>

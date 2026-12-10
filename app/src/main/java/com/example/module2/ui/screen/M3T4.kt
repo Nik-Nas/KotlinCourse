@@ -1,4 +1,4 @@
-package com.example.module2.screen
+package com.example.module2.ui.screen
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -26,7 +26,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.module2.ui.theme.Module2Theme
-import com.example.module2.viewmodel.CounterViewModel
+import com.example.module2.ui.viewmodel.CounterViewModel
 
 class Module3Task4 : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
